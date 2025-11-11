@@ -1,0 +1,8 @@
+{
+  "name": "design-generator-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "cd frontend && npm run dev:full"
+  }
+}
