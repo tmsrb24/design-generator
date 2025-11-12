@@ -61,7 +61,7 @@ except Exception as e:
 
 # Gemini API Configuration
 try:
-    gemini_api_key = "AIzaSyCCrdkJniiQO_LAv_hlU6CzPSXxWbmbnAY"
+    gemini_api_key = ""
     if not gemini_api_key:
         print("GEMINI_API_KEY environment variable not set.")
         gemini_model = None
